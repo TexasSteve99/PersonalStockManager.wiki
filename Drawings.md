@@ -8,6 +8,6 @@ The following drawings are the current proposed architecture.
 
 ## Architecture
 
-![PSM Microservice Architecture](../../blob/master/WikiFiles/Microservice%20Architechture.jpg)
+![PSM Microservice Architecture](../blob/master/WikiFiles/Microservice%20Architechture.jpg)
 
 

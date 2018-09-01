@@ -1,4 +1,4 @@
-# [Project Logo](https://github.com/TexasSteve99/PersonalStockManager/blob/master/favicon.svg)Personal Stock Manager
+<h1><table style="border: 0px solid black;"><tr><td><img src="https://github.com/TexasSteve99/PersonalStockManager/blob/master/favicon.svg" alt="Project Logo"></td><td>Personal Stock Manager</td></tr></table></h1>
 
 ## Description
 

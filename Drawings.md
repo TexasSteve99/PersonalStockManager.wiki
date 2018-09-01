@@ -8,6 +8,6 @@ The following drawings are the current proposed architecture.
 
 ## Architecture
 
-![PSM Microservice Architecture](https://github.com/TexasSteve99/PersonalStockManager/blob/master/WikiFiles/Microservice%20Architechture.jpg)
+![PSM Microservice Architecture](https://github.com/TexasSteve99/PersonalStockManager/blob/master/WikiFiles/Microservice%20Architecture.jpg)
 
 

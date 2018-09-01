@@ -1,0 +1,1 @@
+All files and Wiki pages are copyrighted 2018 by Steven Ervin steven.ervin@icloud.com under [Gnu Public License version 3 (GPLv3)](../blob/master/LICENSE) except were noted.

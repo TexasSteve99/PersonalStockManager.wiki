@@ -1,4 +1,4 @@
-# Personal Stock Manager
+# [Project Logo](https://github.com/TexasSteve99/PersonalStockManager/blob/master/favicon.svg)Personal Stock Manager
 
 ## Description
 

@@ -7,10 +7,10 @@ This project was created for two express purposes:
 * Develop a full featured stock portfolio manager.
 
 ## Architecture (Proposed)
-
+* [[Drawings]]
 ## Metadata
-* [Database Tables|Database]
-* [Microservices Input/Output|Microservices]
+* [[Database Tables|Database]]
+* [[Microservices Input/Output|Microservices]]
 
 
  

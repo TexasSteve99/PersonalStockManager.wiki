@@ -12,9 +12,6 @@ This project was created for two express purposes:
 * [Database Tables|Database]
 * [Microservices Input/Output|Microservices]
 
-## Legalese
-
-All files and Wiki pages are copyrighted 2018 by Steven Ervin <steven.ervin@icloud.com> under Gnu Public License version 3 (GPLv3) except were noted.
 
  
 
